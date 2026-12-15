@@ -1,6 +1,8 @@
 # Scene Illumination & Solar Heat Flux for BuildNet3D
 
-Code and data for the bachelor project **"Learning-Based Solar Radiation Estimation via Relighting-Guided Scene Illumination Modeling"** (CIVIL 390, EPFL), supervised by Prof. Olga Fink.
+Code and data for the bachelor project **"Solar Radiation Estimation via Relighting-Guided Scene Illumination Modeling"** (CIVIL 390, EPFL, June 2026), supervised by Prof. Olga Fink and Chenghao Xu.
+
+📄 [**Project report (PDF)**](Report_Bachelor_Project.pdf) &nbsp;·&nbsp; 📊 [**Presentation slides (PDF)**](Projet%20bachelor.pdf)
 
 This repository is a contribution to [BuildNet3D](https://github.com/EPFL-IMOS/buildnet3d). It extends the BuildNet3D `BlenderProc` image generator with **physically based, time-varying solar illumination**, and adds a pipeline that computes the **solar radiative heat flux** over each face of a semantic building mesh.
 
@@ -132,11 +134,12 @@ outputs/heatflux/                   # heat_flux.py
 | `heatflux_video/`, `heatflux_video2/`, `heatflux_video3/` | Heat flux frames and videos (incident and absorbed) for camera poses 11, 17 and 3, 21 June 2024, one frame every 3 minutes |
 | `rgb/`, `rgb2/`, `rgb3/` | RGB frame sequences for the RGB time-lapse videos |
 | `heatflux_colorbar.png` | Colour scale for the heat flux maps |
-| `Projet bachelor.pdf` | Project presentation |
+| [`Report_Bachelor_Project.pdf`](Report_Bachelor_Project.pdf) | Full project report |
+| [`Projet bachelor.pdf`](Projet%20bachelor.pdf) | Project presentation slides |
 
 ## Acknowledgements
 
-This work builds on [BuildNet3D](https://github.com/EPFL-IMOS/buildnet3d) and its multi-modal image generator, developed at the EPFL Intelligent Maintenance and Operations Systems (IMOS) lab. Many thanks to Prof. Olga Fink for supervising the project.
+This work builds on [BuildNet3D](https://github.com/EPFL-IMOS/buildnet3d) and its multi-modal image generator, developed at the EPFL Intelligent Maintenance and Operations Systems (IMOS) lab. Many thanks to Prof. Olga Fink and Chenghao Xu for supervising the project.
 
 ## Citation
 
